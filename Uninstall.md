@@ -4,5 +4,5 @@
    alias eatinst="python[3] ~/Eat-PKG-Manager/eat-install.py"
    alias eathelp="man ~/Eat-PKG-Manager/eat.1"
    ```
-2. Run `python -c "import shutil,os;dir=os.path.expanduser('~');shutil.rmtree(f'{dir}/Eat-PKG-Manager')`.
+2. Run `python -c "import shutil,os;dir=os.path.expanduser('~');shutil.rmtree(f'{dir}/Eat-PKG-Manager')"`.
 3. Unalias the current commands by running `unalias eat eatinst eathelp`.
